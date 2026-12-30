@@ -1,12 +1,11 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Veritas Bible 디자인 시안
 
-# Run and deploy your AI Studio app
+오프라인 성경 연구 앱 **Veritas Bible**의 화면을 새로 잡으려고 Google AI Studio에서 뽑은 Jetpack Compose 시안입니다. 실제 앱이 아니라 색·글자·배치를 참고하는 용도입니다.
 
-This contains everything you need to run your app locally.
+- 실제 앱 저장소: [veritas-bible-android](https://github.com/jeiel85/veritas-bible-android)
+- 앱 소개 페이지: <https://jeiel85.github.io/veritas-bible-android/>
 
-View your app in AI Studio: https://ai.studio/apps/9ab6e516-3be7-4f86-bc19-c3fee7321854
+아래는 AI Studio가 만든 실행 안내입니다.
 
 ## Run Locally
 
